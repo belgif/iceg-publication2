@@ -4,7 +4,7 @@
     "repository": "https://github.com/belgif/ICEGthema-person",
     "branchtag": "main",
     "name": "person",
-    "filename": "config/person.json",
-    "dummy": "001"
+    "filename": "config/person-ap.json",
+    "dummy": "002"
   }
 ]
